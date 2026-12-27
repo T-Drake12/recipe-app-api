@@ -15,19 +15,19 @@ class CalcTests(SimpleTestCase):
         res = calc.add(7, 2)
         self.assertEqual(res, 9)
         
-        
+
     def test_multibecate_numbers(self):
         "Test multibecating numbers together."
         res = calc.multibecate(2, 5)
         self.assertEqual(res, 10)
         
-        
+
     def test_division_numbers(self):
         """ Test Division numbers on each other """
         res = calc.division(8, 2)
         self.assertEqual(res, 4)
         
-        
+
     def test_minus_numbers(self):
         """ Test Minus Numbers from each other """
         res = calc.minus(10, 3)
