@@ -21,4 +21,3 @@ def division(x, y):
 def minus(x, y):
     """minus y from x then return the result"""
     return x - y
-
